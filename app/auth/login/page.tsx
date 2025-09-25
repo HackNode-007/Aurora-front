@@ -29,8 +29,8 @@ const AuroraLogin: React.FC = () => {
         //Todo
         // document.cookie = `authToken=${response.data.token}; path=/; secure; samesite=strict`;
 
-        await router.push('/user/dashboard');
-        alert('Login successful! Redirecting to dashboard...');
+        router.push('/user/home');
+        alert('Login successful! Redirecting to home page...');
 
     }catch (err) {
       if (err.response) {
@@ -112,9 +112,9 @@ const AuroraLogin: React.FC = () => {
                 Register
             </button>
         </p>
-        
+
       </div>
-      
+
     </div>
   );
 };
